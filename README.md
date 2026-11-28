@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/about-m-light.svg?v=90723e7b" /><source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg?v=8c5d4059" /><source media="(max-width: 600px)" srcset="./assets/about-m-dark.svg?v=e4c5fb67" /><img src="./assets/about-dark.svg?v=7358d711" width="100%" alt="I build precise, thoughtful digital products — from scalable backend architectures to fluid user interfaces." /></picture>
+  <picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/about-m-light.svg?v=b730c132" /><source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg?v=372855b6" /><source media="(max-width: 600px)" srcset="./assets/about-m-dark.svg?v=33674c99" /><img src="./assets/about-dark.svg?v=0f00cf6c" width="100%" alt="I build precise, thoughtful digital products — from scalable backend architectures to fluid user interfaces." /></picture>
 </p>
 
 <p align="left">
@@ -38,7 +38,7 @@
 <br />
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/activity-m-light.svg?v=d892590b" /><source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg?v=aaa2a671" /><source media="(max-width: 600px)" srcset="./assets/activity-m-dark.svg?v=0ba888f3" /><img src="./assets/activity-dark.svg?v=c17ffe60" width="100%" alt="GitHub activity" /></picture>
+  <picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/activity-m-light.svg?v=444378f5" /><source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg?v=3bc06e0a" /><source media="(max-width: 600px)" srcset="./assets/activity-m-dark.svg?v=aef06667" /><img src="./assets/activity-dark.svg?v=c9ef1efc" width="100%" alt="GitHub activity" /></picture>
 </p>
 
 <br />
