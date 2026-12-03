@@ -38,7 +38,7 @@
 <br />
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/activity-m-light.svg?v=6eff7455" /><source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg?v=ccd9e718" /><source media="(max-width: 600px)" srcset="./assets/activity-m-dark.svg?v=d490ce19" /><img src="./assets/activity-dark.svg?v=ebb215b6" width="100%" alt="GitHub activity" /></picture>
+  <picture><source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/activity-m-light.svg?v=0da5d6bf" /><source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg?v=299359d1" /><source media="(max-width: 600px)" srcset="./assets/activity-m-dark.svg?v=a899967b" /><img src="./assets/activity-dark.svg?v=51e3d771" width="100%" alt="GitHub activity" /></picture>
 </p>
 
 <br />
